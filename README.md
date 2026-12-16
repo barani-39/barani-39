@@ -6,9 +6,9 @@
 
 <div align="center">
 
-<a href="https://autonvia.com"><img src="https://img.shields.io/badge/EXPLORE-AUTONVIA-11273e?style=for-the-badge&logo=vercel&logoColor=76e9f4" alt="AUTONVIA website" /></a>
-<a href="https://github.com/barani-39/safedose-nearmiss"><img src="https://img.shields.io/badge/VIEW-PUBLIC_CODE-1b1d38?style=for-the-badge&logo=github&logoColor=ffffff" alt="Public engineering code" /></a>
-<a href="https://github.com/barani-39?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-173042?style=for-the-badge&logo=github&logoColor=9eeef1" alt="Explore GitHub repositories" /></a>
+<a href="https://autonvia.com"><img src="./assets/badge-autonvia.svg" alt="AUTONVIA website" /></a>
+<a href="https://github.com/barani-39/safedose-nearmiss"><img src="./assets/badge-public-code.svg" alt="Public engineering code" /></a>
+<a href="https://github.com/barani-39?tab=repositories"><img src="./assets/badge-repositories.svg" alt="Explore GitHub repositories" /></a>
 
 **Software Engineering × Applied AI × Product Building**
 
@@ -130,7 +130,7 @@ Early public work exploring repository intelligence and code understanding.
 ## `04` &nbsp; TECH STACK
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,ts,js,react,nextjs,nodejs,fastapi,postgres,docker,git,github,vercel,firebase,supabase&perline=8&theme=dark" alt="Java, Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, Git, GitHub, Vercel, Firebase, Supabase" />
+  <img src="./assets/profile-tech-stack.svg" alt="Java, Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, PostgreSQL, Docker, Git, GitHub, Vercel, Firebase, Supabase" />
 </p>
 
 | Focus | Technologies and concepts |
@@ -157,8 +157,8 @@ Early public work exploring repository intelligence and code understanding.
 
 Interested in **Software Engineering, Backend Systems, and Applied AI** opportunities.
 
-<a href="https://autonvia.com"><img src="https://img.shields.io/badge/EXPLORE-AUTONVIA-0b2035?style=for-the-badge&logo=vercel&logoColor=65e5ef" alt="AUTONVIA" /></a>
-<a href="https://github.com/barani-39?tab=repositories"><img src="https://img.shields.io/badge/REVIEW-GITHUB_WORK-1b203c?style=for-the-badge&logo=github&logoColor=ffffff" alt="Review public GitHub repositories" /></a>
+<a href="https://autonvia.com"><img src="./assets/badge-autonvia.svg" alt="AUTONVIA" /></a>
+<a href="https://github.com/barani-39?tab=repositories"><img src="./assets/badge-github-work.svg" alt="Review public GitHub repositories" /></a>
 
 <sub>© Baranidharan T S · Engineering & Applied AI · 2028</sub>
 
